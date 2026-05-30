@@ -1,0 +1,60 @@
+body{
+	background: url("../img/connectwork.webp");
+	font-family: verdana;
+}
+
+header, main, footer{
+background: white;
+width: 70%;
+margin: 10px auto;
+padding: 15px;
+border-radius: 20px;
+}
+
+/*centrar texto en header y footer*/
+
+header,footer{text-align: center;}
+
+/*texto de caja main, justificado y con mayor interlineado*/
+
+main p{
+	text-align: justify;
+	line-height: 32px;
+}
+
+main:hover{
+
+	background: black;
+	color: white;
+}
+
+header:hover{
+background:yellow ;
+color:gray ;
+}
+
+footer:hover{
+background:#317873 ;
+color: #99FFFF;
+}
+
+ .boton{
+	text-align: center;
+	margin: 50px 0;
+}
+
+.boton a{
+	color: crimson;
+	text-decoration: none;
+	border: 7px solid crimson;
+	padding: 10px 50px;
+	display: inline-block;
+	text-align: center;
+	letter-spacing: 2px;
+}
+
+.boton a:hover{
+	color: white;
+	transition: 0.5s;
+	border: 1px solid whites;
+}
